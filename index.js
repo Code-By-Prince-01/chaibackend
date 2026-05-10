@@ -22,6 +22,10 @@ app.get('/youtube', (req, res) => {
     res.send('Welcome to YouTube')
 })
 
+app.get('/facebook', (req, res) => {
+    res.send('Welcome to Facebook')
+})
+
 app.listen(process.env.PORT, () => {
   console.log(`Example app listening on port ${port}`)
 })
